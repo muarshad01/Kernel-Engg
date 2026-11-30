@@ -83,11 +83,11 @@
 
 ## FA-3 - [H-100]
 * [Modal GPU Glossary](https://modal.com/gpu-glossary/device-hardware/streaming-multiprocessor)
-* **Too1-1**: Tensor Memory Accelerator (TMA)
-* **Tool-2**: WarpGroup Matrix Multiply-Accumulate (WGMMA)
-  * `wgmma.mma_async` versus `mma sync`
-* Producer Consumer
-
+1. **Too1-1**: Tensor Memory Accelerator (TMA)
+2. **Tool-2**: WarpGroup Matrix Multiply-Accumulate (WGMMA) - `wgmma.mma_async` versus `mma sync`
+3. WARP specialization
+4. async pipeline
+  
 #### Example: Data Copy
 * Consider $Key_{tile} = 64 \times 128$.
 
